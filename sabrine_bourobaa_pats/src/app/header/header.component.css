@@ -1,0 +1,43 @@
+mat-toolbar {
+    background-color: #0a1f38; /* Couleur de fond */
+    color: #ffffff; /* Couleur du texte */
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    height: 64px; /* Hauteur de la toolbar */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Ombre pour donner un effet de relief */
+  }
+  
+  mat-toolbar button {
+    color: #ffffff; /* Couleur des icônes */
+  }
+  
+  mat-toolbar .example-spacer {
+    flex: 1; /* Permet d'espacer les éléments en poussant ceux de droite vers le bord */
+  }
+  
+  mat-toolbar .example-icon {
+    margin: 0 8px; /* Espacement entre les boutons */
+    transition: background-color 0.3s ease; /* Transition fluide pour les hover */
+  }
+  
+  mat-toolbar .example-icon:hover {
+    background-color: rgba(255, 255, 255, 0.1); /* Effet de survol */
+    border-radius: 50%; /* Forme arrondie pour l'effet hover */
+  }
+  
+  mat-toolbar .favorite-icon {
+    color: #f50057; /* Couleur spéciale pour l'icône "favorite" */
+  }
+  
+  mat-toolbar span {
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  mat-toolbar .menu-icon {
+    color: #f0a500; /* Couleur de l'icône de menu */
+  }
+  
