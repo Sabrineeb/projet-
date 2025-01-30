@@ -1,0 +1,15 @@
+
+<div class="tshirt-container">
+    <div *ngFor="let tshirt of pantlon" class="tshirt-card">
+      <img [src]="tshirt.imageUrl" alt="{{ tshirt.name }}" class="tshirt-image" />
+      <div class="tshirt-info">
+        <h3>{{ tshirt.name }}</h3>
+        <p class="category">{{ tshirt.category }}</p>
+        <p class="price">${{ tshirt.price.toFixed(2) }}</p> <!-- Muestra el precio con dos decimales -->
+        <button mat-button routerLink="/prod" routerLinkActive="active"class="add-to-cart">Añadir al carrito</button>
+      </div>
+    </div>
+  </div>
+
+
+  

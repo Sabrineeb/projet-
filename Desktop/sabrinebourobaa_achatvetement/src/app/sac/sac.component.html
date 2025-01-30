@@ -1,0 +1,12 @@
+<div class="sac-container">
+    <div *ngFor="let sac of sacs" class="sac-card">
+      <img [src]="sac.imageUrl" alt="{{ sac.name }}" class="sac-image" />
+      <div class="sac-info">
+        <h3>{{ sac.name }}</h3>
+        <p class="category">{{ sac.category }}</p>
+        <p class="price">${{ sac.price.toFixed(2) }}</p>
+        <button class="add-to-cart">Ajouter au panier</button>
+      </div>
+    </div>
+  </div>
+  

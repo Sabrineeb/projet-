@@ -1,0 +1,21 @@
+<header class="header">
+  <div class="logo">
+    BellaÖ
+  </div>
+  <nav class="navg">
+    <a mat-button routerLink="/shrit" routerLinkActive="active">Shirt</a>
+    <a mat-button routerLink="/panttlon" routerLinkActive="active">Pants</a>
+    <a mat-button routerLink="/chuseure" routerLinkActive="active">Shoes</a>
+    <a mat-button routerLink="/sac" routerLinkActive="active">Bags</a>
+    <a mat-button routerLink="/accsisorie" routerLinkActive="active">Accessories</a>
+  
+
+<div class="clothes-container">
+  <div *ngFor="let item of clothes" class="clothes-item">
+    <img [src]="item.imageUrl" alt="{{ item.name }}" class="clothes-image">
+    <div class="clothes-info">
+      <h3>{{ item.name }}</h3>
+      <p>{{ item.category }}</p>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,32 @@
+<div>
+  <h2>Contact Form</h2>
+
+  <!-- Form to create or update a contact form -->
+  <div>
+    <h3>Create / Update Contact Form</h3>
+    <input type="text" [(ngModel)]="contactForm.firstName" placeholder="First Name" />
+    <input type="text" [(ngModel)]="contactForm.lastName" placeholder="Last Name" />
+    <input type="email" [(ngModel)]="contactForm.email" placeholder="Email" />
+    <input type="text" [(ngModel)]="contactForm.subject" placeholder="Subject" />
+    <textarea [(ngModel)]="contactForm.message" placeholder="Message"></textarea>
+
+    <button (click)="createContactForm()">Create Contact Form</button>
+    <button (click)="updateContactForm()">Update Contact Form</button>
+  </div>
+
+  <!-- Form to delete a contact form -->
+  <div>
+    <h3>Delete Contact Form</h3>
+    <input type="number" [(ngModel)]="contactFormId" placeholder="Enter ContactForm ID" />
+    <button (click)="deleteContactForm()">Delete Contact Form</button>
+  </div>
+
+  <!-- Form to get a contact form by ID -->
+  <div>
+    <h3>Get Contact Form by ID</h3>
+    <input type="number" [(ngModel)]="contactFormId" placeholder="Enter ContactForm ID" />
+    <button (click)="getContactForm()">Get Contact Form</button>
+  </div>
+
+  <p>{{ responseMessage }}</p>
+</div>

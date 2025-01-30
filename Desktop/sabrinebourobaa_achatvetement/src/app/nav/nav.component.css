@@ -1,0 +1,58 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  background-color: #fdf7f7;
+  font-family: 'Arial', sans-serif;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #131212;
+}
+
+.cart-item img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.navigation a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #090909;
+}
+
+.navigation a.active {
+  color: goldenrod;
+  font-weight: bold;
+}
+
+.search-social {
+  display: flex;
+  align-items: center;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+}
+
+.search input {
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  padding: 5px 10px;
+}
+
+.social-icons a {
+  margin-left: 10px;
+  color: #333;
+}
+
+.social-icons mat-icon {
+  font-size: 20px;
+}

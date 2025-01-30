@@ -1,0 +1,87 @@
+/* Conteneur général de tous les bijoux */
+.bijou-container {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    width: 300px;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  /* Lorsqu'on survole le bijou, on ajoute un effet */
+  .bijou-container:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Image du bijou, avec un style qui garde la même taille et ajoute un effet */
+  .bijou-image {
+    width: 100%;
+    height: auto;
+    max-width: 250px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+  }
+  
+  .bijou-image:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Titre du bijou */
+  h2 {
+    font-size: 1.5em;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    margin: 10px 0;
+    font-weight: bold;
+  }
+  
+  /* Description du bijou */
+  p {
+    font-size: 14px;
+    color: #666;
+    margin: 0 0 10px;
+    line-height: 1.5;
+  }
+  
+  /* Ajout du prix, style pour qu'il soit visible et élégant */
+  .price {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #d06818;
+    margin-bottom: 15px;
+  }
+  
+  /* Style du bouton d'ajout au panier */
+  .add-to-cart {
+    background-color: #d8871c;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .add-to-cart:hover {
+    background-color: #ea6f1d;
+    transform: scale(1.05);
+  }
+  
+  .add-to-cart:active {
+    background-color: #df7c18;
+  }
+  
+  /* Utiliser un display flex pour organiser les bijoux sur des lignes */
+  .bijou-container {
+    display: inline-block;
+    vertical-align: top;
+    width: 100%;
+    max-width: 300px;
+  }
+  

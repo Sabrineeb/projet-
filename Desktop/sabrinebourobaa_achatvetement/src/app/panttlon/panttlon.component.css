@@ -1,0 +1,121 @@
+/* General style for the container of all t-shirt cards */
+.tshirt-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding: 20px;
+    background-color: #fefafa;
+  }
+  
+  /* Individual t-shirt card styles */
+  .tshirt-card {
+    background-color: #f8f2f2;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 300px;
+    margin: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+  }
+  
+  /* Hover effect for the card */
+  .tshirt-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+  /* Zoom effect on image on hover */
+  .tshirt-card:hover .tshirt-image {
+    transform: scale(1.1);
+  }
+  
+  /* Styles for t-shirt info section */
+  .tshirt-info {
+    padding: 20px;
+    font-family: 'Roboto', sans-serif;
+  }
+  /* Image styles */
+  .tshirt-image {
+    width: 100%;
+    height: auto; /* Ensure the height is proportional to the width */
+    max-height: 250px; /* Limit the image height to maintain card proportions */
+    object-fit: cover; /* Ensures the image covers the area without distortion */
+    border-bottom: 2px solid #f0f0f0;
+    border-radius: 8px 8px 0 0;
+    transition: transform 0.3s ease;
+  }
+  
+  /* Zoom effect on image on hover */
+  .tshirt-card:hover .tshirt-image {
+    transform: scale(1.1);
+  }
+  
+  
+  /* T-shirt name styles */
+  .tshirt-info h3 {
+    font-size: 1.3em;
+    color: #333;
+    margin: 10px 0;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  /* Hover effect on name */
+  .tshirt-card:hover .tshirt-info h3 {
+    color: #f39c12;  /* Light orange color */
+  }
+  
+  /* Category text styles */
+  .tshirt-info .category {
+    color: #777;
+    font-size: 1.1em;
+    margin: 8px 0;
+    font-weight: 300;
+  }
+  
+  /* Price text styles */
+  .tshirt-info .price {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #e67e22; /* Golden color */
+    margin: 15px 0;
+  }
+  
+  /* Add to cart button styles */
+  .add-to-cart {
+    background-color: #f39c12;
+    color: #f86612;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+  }
+  
+  /* Hover effect for the add to cart button */
+  .add-to-cart:hover {
+    background-color: #e67e22;
+  }
+  .search-container {
+    margin: 20px;
+    text-align: center;
+  }
+  
+  .search-input {
+    width: 80%;
+    padding: 10px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+  }
+  
+  .search-input:focus {
+    border-color: #f39c12;
+    outline: none;
+  }
+  
+  

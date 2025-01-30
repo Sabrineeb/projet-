@@ -1,0 +1,102 @@
+/* General style for the container of all sac cards */
+.sac-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding: 20px;
+  }
+  
+  /* Individual sac card styles */
+  .sac-card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 300px;
+    margin: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+  }
+  
+  /* Hover effect for the card */
+  .sac-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Zoom effect on image on hover */
+  .sac-card:hover .sac-image {
+    transform: scale(1.1);
+  }
+  
+  /* Styles for sac info section */
+  .sac-info {
+    padding: 20px;
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  /* Image styles */
+  .sac-image {
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    object-fit: cover;
+    border-bottom: 2px solid #f0f0f0;
+    border-radius: 8px 8px 0 0;
+    transition: transform 0.3s ease;
+  }
+  
+  /* Zoom effect on image on hover */
+  .sac-card:hover .sac-image {
+    transform: scale(1.1);
+  }
+  
+  /* Sac name styles */
+  .sac-info h3 {
+    font-size: 1.3em;
+    color: #333;
+    margin: 10px 0;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  /* Hover effect on name */
+  .sac-card:hover .sac-info h3 {
+    color: #f39c12;  /* Light orange color */
+  }
+  
+  /* Category text styles */
+  .sac-info .category {
+    color: #777;
+    font-size: 1.1em;
+    margin: 8px 0;
+    font-weight: 300;
+  }
+  
+  /* Price text styles */
+  .sac-info .price {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #e67e22; /* Golden color */
+    margin: 15px 0;
+  }
+  
+  /* Add to cart button styles */
+  .add-to-cart {
+    background-color: #f39c12;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+  }
+  
+  /* Hover effect for the add to cart button */
+  .add-to-cart:hover {
+    background-color: #e67e22;
+  }
+  

@@ -1,0 +1,153 @@
+
+<div class="split-container">
+  <!-- Split Section: Blog -->
+  <div class="split-item" style="background-image: url('https://i.pinimg.com/736x/f1/79/6f/f1796f55d142377a3b240788324e6ebf.jpg');">
+    <div class="overlay">
+      <h2>BLOG</h2>
+    </div>
+  </div>
+
+  <!-- Split Section: Boutique -->
+  <div class="split-item" style="background-image: url('https://i.pinimg.com/736x/e5/43/e7/e543e77e342361b6f38d3bf73c585146.jpg');">
+    <div class="overlay">
+      <h2>BOUTIQUE</h2>
+    </div>
+  </div>
+</div>
+
+
+<div id="carouselExampleControlsNoTouching" class="carousel slide" data-bs-touch="false">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <video class="d-block w-100" controls>
+        <source src="https://pin.it/66vo2k6QW" type="video/mp4">
+        Votre navigateur ne prend pas en charge la vidéo.
+      </video>
+    </div>
+    <div class="carousel-item">
+      <video class="d-block w-100" controls>
+        <source src="https://www.example.com/video2.mp4" type="video/mp4">
+        Votre navigateur ne prend pas en charge la vidéo.
+      </video>
+    </div>
+    <div class="carousel-item">
+      <video class="d-block w-100" controls>
+        <source src="https://i.pinimg.com/736x/e4/53/1f/e4531fcaf5ddfd0535aa7bd3f1c29490.jpg" type="video/mp4">
+        Votre navigateur ne prend pas en charge la vidéo.
+      </video>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControlsNoTouching" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControlsNoTouching" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- Catégories -->
+
+<!-- Produits en promotion / Nouveautés -->
+<section class="promotions">
+  <h2>Nos Nouveautés</h2>
+  <div class="product">
+    <img src="https://i.pinimg.com/736x/e4/cb/53/e4cb53f27401b499eb387b396bc11daf.jpg" alt="Produit 1">
+     
+  <div class="hero-text">
+    <button class="cta-btn">Shop Now</button>
+    </div>
+  </div>
+  <div class="product">
+    <!-- Ajouter une image pour le produit 2 -->
+    <img src="https://i.pinimg.com/736x/11/b5/df/11b5df6f48cf0df4b7087af4062fb3e7.jpg" alt="Produit 2">
+     
+  <div class="hero-text">
+    <button class="cta-btn">Shop Now</button>
+    </div>
+  </div>
+  <div class="product">
+    <img src="https://i.pinimg.com/736x/e1/0a/a1/e10aa1bd94c77b634dbc68434f361078.jpg" alt="Produit 3">
+     
+  <div class="hero-text">
+    <button class="cta-btn">Shop Now</button>
+    </div>
+  </div>
+</section>
+
+<!-- Témoignages -->
+<section class="testimonials">
+  <h2>Témoignages</h2>
+  <div class="testimonial">
+    <p>"J'adore cette boutique ! Des produits de qualité et un service impeccable."</p>
+    <p>- Client satisfait</p>
+  </div>
+  <div class="testimonial">
+    <p>"Les vêtements sont à la mode et le site est facile à naviguer."</p>
+    <p>- Autre client satisfait</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<div class="footer-container">
+  <!-- Section gauche -->
+  <div class="footer-left">
+    <!-- Icônes sociales -->
+    <div class="social-icons">
+      <a mat-icon-button href="https://instagram.com" target="_blank">
+        <mat-icon>instagram</mat-icon>
+      </a>
+      <a mat-icon-button href="https://facebook.com" target="_blank">
+        <mat-icon>facebook</mat-icon>
+      </a>
+      <a mat-icon-button href="https://youtube.com" target="_blank">
+        <mat-icon>youtube</mat-icon>
+      </a>
+      <a mat-icon-button href="https://pinterest.com" target="_blank">
+        <mat-icon>pinterest</mat-icon>
+      </a>
+    </div>
+
+    <!-- Section pour recevoir les actualités -->
+    <div class="footer-right">
+      <p>Recevez toute mon actu</p>
+      <form (ngSubmit)="onSubmit()" class="contact-form-content">
+        <input type="email" placeholder="email" name="email" [(ngModel)]="contact.firstName" required>
+        <button class="btn-send">S’abonner</button>
+      </form>
+    </div>
+
+    <!-- Collaboration -->
+    <div class="collaboration">
+      <p>Collaborations</p>
+      <p>Pour les relations presses, contactez-moi sur :</p>
+      <a href="mailto:info&#64;monsite.fr" class="contact-email">info&#64;monsite.fr</a>
+
+    </div>
+
+    <!-- Liens légaux -->
+    <div class="footer-links">
+      <ul class="legal-links">
+        <li><a href="/politique-de-confidentialite" class="legal-link">Politique de confidentialité</a></li>
+        <li><a href="/politique-de-cookies" class="legal-link">Politique de cookies</a></li>
+        <li><a href="/mentions-legales" class="legal-link">Mentions légales</a></li>
+      </ul>
+    </div>
+  </div>
+
+  
+  <!-- Section droite -->
+  <div class="footer-right">
+    <!-- Formulaire de contact -->
+    <h3>Vous pouvez aussi me contacter ici</h3>
+    <form (ngSubmit)="onSubmit()" class="contact-form-content">
+      <input type="text" placeholder="Prénom" name="firstName" [(ngModel)]="contact.firstName" required>
+      <input type="text" placeholder="Nom" name="lastName" [(ngModel)]="contact.lastName" required>
+      <input type="email" placeholder="E-mail" name="email" [(ngModel)]="contact.email" required>
+      <input type="text" placeholder="Objet" name="subject" [(ngModel)]="contact.subject" required>
+      <textarea placeholder="Message" name="message" [(ngModel)]="contact.message" required></textarea>
+      <button type="submit" class="btn-send">Envoyer</button>
+    </form>
+  </div>
+</div>

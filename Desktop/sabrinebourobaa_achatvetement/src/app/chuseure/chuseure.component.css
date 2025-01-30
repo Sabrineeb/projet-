@@ -1,0 +1,88 @@
+/* Style for the search bar input field */
+.search-container {
+    margin: 20px;
+    text-align: center;
+  }
+  
+  .search-input {
+    width: 80%;
+    padding: 10px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+  }
+  
+  .search-input:focus {
+    border-color: #f39c12;
+    outline: none;
+  }
+  
+  /* T-shirt container styling */
+  .tshirt-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding: 20px;
+  }
+  
+  /* Individual t-shirt card styles */
+  .tshirt-card {
+    background-color: #fdfbfb;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+    width: 300px;
+    margin: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+  }
+  
+  /* Image styles */
+  .tshirt-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-bottom: 2px solid #f0f0f0;
+    border-radius: 8px 8px 0 0;
+  }
+  
+  /* T-shirt info styling */
+  .tshirt-info {
+    padding: 20px;
+  }
+  
+  .tshirt-info h3 {
+    font-size: 1.3em;
+    color: #333;
+    margin: 10px 0;
+  }
+  
+  .tshirt-info .category {
+    color: #777;
+    font-size: 1.1em;
+    margin: 8px 0;
+  }
+  
+  .tshirt-info .price {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #e67e22;
+    margin: 15px 0;
+  }
+  
+  .add-to-cart {
+    background-color: #f39c12;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .add-to-cart:hover {
+    background-color: #e67e22;
+  }
+  
